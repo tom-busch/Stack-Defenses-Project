@@ -25,7 +25,9 @@ runs don't interfere with each other.
 ## Running
 
 ```bash
-chmod +x canary_demo.sh nx_demo.sh aslr_demo.sh
+tar -xzf stack_defense_demo.tar.gz
+cd stack_defense_demo
+chmod +x *.sh
 ./canary_demo.sh | tee canary_output.txt
 ./nx_demo.sh      | tee nx_output.txt
 ./aslr_demo.sh    | tee aslr_output.txt
